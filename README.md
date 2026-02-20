@@ -1,1 +1,3 @@
-# como-comprar-ripple-xrp
+[**Cómo comprar Ripple (XRP)**](https://topcryptoguide.com/como-comprar-ripple-xrp/)
+
+Este artículo explica **cómo comprar Ripple (XRP)**, una de las criptomonedas más populares enfocada en **pagos rápidos y económicos entre instituciones financieras** a través del protocolo XRP Ledger. Para adquirir XRP normalmente debes **crear una cuenta en un exchange confiable donde esté listado** (como Binance, Kraken, Bitstamp o KuCoin), **verificar tu identidad** si corresponde y **depositar fondos** mediante transferencia bancaria, tarjeta o stablecoins como USDT para luego ejecutar la compra en el mercado spot. Algunos exchanges también permiten **comprar XRP directamente con tarjeta de crédito/débito**. Tras la compra, se recomienda **mover los tokens a un wallet seguro** donde controles tus claves privadas para proteger tus activos digitales.
